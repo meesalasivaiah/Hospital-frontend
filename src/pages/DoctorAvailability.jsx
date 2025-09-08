@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import "../styles/DoctorAvailability.css";
 
 const DoctorAvailability = () => {
@@ -8,7 +8,7 @@ const DoctorAvailability = () => {
 
   // ✅ Fetch doctors
   useEffect(() => {
-    fetch("http://localhost:8032/api/doctors")
+    fetch("https://hospital-backend-1q9b.onrender.com/api/doctors")
       .then((res) => res.json())
       .then((data) => setDoctors(data))
       .catch((err) => console.error("Error fetching doctors:", err));

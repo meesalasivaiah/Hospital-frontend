@@ -2,7 +2,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:8032/api", // your backend base URL
+  baseURL: "https://hospital-backend-1q9b.onrender.com/api", // your backend base URL
 });
 
 // Attach JWT token to every request if available

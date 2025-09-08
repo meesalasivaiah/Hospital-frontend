@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import "../styles/doctors.css";
 
 const Doctors = () => {
@@ -35,7 +35,7 @@ const Doctors = () => {
   // ✅ Add new doctor
   const handleSubmit = (e) => {
     e.preventDefault();
-    fetch("http://localhost:8032/api/doctors", {
+    fetch("https://hospital-backend-1q9b.onrender.com/api/doctors", {
       method: "POST",
       headers: { 
         "Content-Type": "application/json",

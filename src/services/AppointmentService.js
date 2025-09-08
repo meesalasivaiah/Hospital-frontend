@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8032/api/appointments";
+const API_URL = "https://hospital-backend-1q9b.onrender.com/api/appointments";
 
 class AppointmentService {
   getAllAppointments(token) {

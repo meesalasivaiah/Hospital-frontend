@@ -48,7 +48,7 @@ const Appointments = () => {
       doctorId: Number(formData.doctorId)
     };
 
-    fetch("http://localhost:8032/api/appointments", {
+    fetch("https://hospital-backend-1q9b.onrender.com/api/appointments", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(requestData)
