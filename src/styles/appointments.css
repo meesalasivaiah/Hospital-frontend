@@ -1,0 +1,68 @@
+.appointments-page {
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #2d3436;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #0984e3;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background: #74b9ff;
+  color: white;
+}
+
+/* Form */
+.add-appointment form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 450px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.add-appointment select,
+.add-appointment input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.add-appointment button {
+  background: #0984e3;
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-appointment button:hover {
+  background: #74b9ff;
+}

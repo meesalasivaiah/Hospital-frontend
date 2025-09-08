@@ -1,0 +1,69 @@
+.patients-page {
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #2d3436;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #0984e3;
+}
+
+/* Patient Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background: #74b9ff;
+  color: white;
+}
+
+/* Add Patient Form */
+.add-patient form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.add-patient input, 
+.add-patient select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.add-patient button {
+  background: #00cec9;
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-patient button:hover {
+  background: #55efc4;
+}

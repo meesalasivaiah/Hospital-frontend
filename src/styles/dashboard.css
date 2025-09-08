@@ -1,0 +1,75 @@
+.dashboard {
+  padding: 20px;
+}
+
+.dashboard h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #2d3436;
+}
+
+.dashboard p {
+  margin-bottom: 30px;
+  color: #636e72;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.card button {
+  background: #0984e3;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #74b9ff;
+}
+
+/* Different color highlights */
+.patients {
+  border-left: 6px solid #00cec9;
+}
+
+.doctors {
+  border-left: 6px solid #6c5ce7;
+}
+
+.appointments {
+  border-left: 6px solid #fd79a8;
+}
+
+.queue {
+  border-left: 6px solid #e17055;
+}

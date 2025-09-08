@@ -1,0 +1,68 @@
+.doctors-page {
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #2d3436;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #6c5ce7;
+}
+
+/* Doctors Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 30px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table th, table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+table th {
+  background: #a29bfe;
+  color: white;
+}
+
+/* Add Doctor Form */
+.add-doctor form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 400px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.add-doctor input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.add-doctor button {
+  background: #6c5ce7;
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-doctor button:hover {
+  background: #a29bfe;
+}
